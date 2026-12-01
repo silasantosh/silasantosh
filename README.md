@@ -26,3 +26,7 @@ I build free tools and simple guides for Indian nonprofits. I started **[Impact 
 ## Say hello
 
 Have an idea for a free tool? Open an issue on any repo in [impact-connect-in](https://github.com/impact-connect-in).
+
+## Support these tools
+
+Like the tools? [Sponsor on GitHub](https://github.com/sponsors/silasantosh) or see [how support works](https://github.com/silasantosh/support).
